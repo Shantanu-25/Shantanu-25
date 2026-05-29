@@ -1,4 +1,16 @@
 ## Hi there 👋
+I'm Shantanu Giri 👋
+
+B.Tech CSE (Gaming Technology) student at VIT Bhopal passionate about building AI-driven systems, full-stack applications, automation workflows, and cybersecurity-focused solutions.
+
+Currently exploring:
+
+* AI/ML & Multi-Agent Systems
+* DevOps & Backend Engineering
+* Cybersecurity & System Security
+* Game Tech & Interactive Systems
+
+I enjoy building fast, scalable projects and turning ideas into real products.
 
 <!--
 **Shantanu-25/Shantanu-25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
